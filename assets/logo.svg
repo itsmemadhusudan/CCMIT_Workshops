@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Aashraya Shrestha</title>
+  <rect width="120" height="120" rx="28" fill="#0B0D10"/>
+  <path fill="#C8F542" d="M28 92 60 24l16 34H61.5L60 54.5 48 80h28l6 12H28z"/>
+  <path fill="#F4F4F0" d="M70 52c12 0 22 7.5 22 18.5 0 8.2-5.4 14.2-14.6 17.2l12.6 16.3H74.2L64 87.2h-3.2C49.2 87.2 41 79.6 41 68.8 41 58.6 49.4 52 62 52h8zm-6.5 12.2c-5.4 0-8.8 2.8-8.8 6.8s3.5 6.8 9.2 6.8h6.4c4.8 0 8-2.4 8-6.6s-3.5-7-8.8-7h-6z"/>
+</svg>
