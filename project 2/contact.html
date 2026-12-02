@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Demo Name — Get in Touch</title>
+  <meta name="description" content="Contact Demo Name, Computer Science student at CCMIT. Send a message for collaboration, portfolio feedback, or learning conversations in Lalitpur, Nepal.">
+  <meta name="author" content="Demo Name">
+  <meta name="theme-color" content="#0b1210">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Demo Name</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Work</a>
+      <a href="skills.html">Skills</a>
+      <a class="is-active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>Let’s build something useful together.</h1>
+      <p class="page-lede">
+        Open to student collaborations, portfolio feedback, and learning conversations.
+        Prefer email for first contact — responses are usually within a few days.
+      </p>
+    </section>
+
+    <section class="section contact-page">
+      <div class="contact-layout">
+        <aside class="contact-panel">
+          <h2>Direct details</h2>
+          <ul class="contact-details">
+            <li>
+              <span>Email</span>
+              <a href="mailto:hello@demoname.dev">hello@demoname.dev</a>
+            </li>
+            <li>
+              <span>Location</span>
+              <p>Lalitpur, Nepal</p>
+            </li>
+            <li>
+              <span>School</span>
+              <p>CCMIT · Computer Science</p>
+            </li>
+            <li>
+              <span>Links</span>
+              <p><a href="#">GitHub</a> · <a href="#">LinkedIn</a></p>
+            </li>
+          </ul>
+          <div class="contact-note">
+            <p>
+              This is a static demo form. Submitting opens your email app with the message
+              ready to send.
+            </p>
+          </div>
+        </aside>
+
+        <form class="contact-form contact-form-card" action="mailto:hello@demoname.dev" method="post" enctype="text/plain">
+          <h2>Send a message</h2>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Subject
+            <input type="text" name="subject" placeholder="What is this about?" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="6" placeholder="Say hello, share feedback, or ask a question…" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Demo Name</p>
+    <p>© 2026 · Built with HTML &amp; CSS</p>
+  </footer>
+</body>
+</html>
